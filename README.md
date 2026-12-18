@@ -81,7 +81,7 @@ lesson 1 и lesson 2 выполнены полностью - 10
 - [Отчёт (DOCX)](reports/ДЗ_отчет.docx)
 - [Ссылка для ЛМС](reports/ДЗ_ссылка.txt)
 
-Реализованы занятие 1 и задания `lesson2/task01`—`task08`:
+Реализованы занятие 1 и задания `lesson2/task01-task08`:
 
 - `ci.yml`: `lint-test` → `docker` (build + Trivy + push в GHCR) → `smoke`;
 - кэш pip и Docker-слоёв (GitHub Actions cache);
@@ -89,7 +89,7 @@ lesson 1 и lesson 2 выполнены полностью - 10
 - Trivy `CRITICAL,HIGH` с `ignore-unfixed` и `.trivyignore`;
 - promotion `docker-staging-local → docker-release-local` через `jf rt docker-promote --copy`;
 - деплой из release-репозитория через `docker-compose.deploy.yml`;
-- откат переключением тега без пересборки (13–14 секунд).
+- откат переключением тега без пересборки (13-14 секунд).
 
 Финально развёрнута версия `1.0.1`; откат на `1.0.0` проверен.
 
